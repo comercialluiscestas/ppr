@@ -1,0 +1,7 @@
+project_id = "wswzaeeopiagzjjktwik"
+
+[functions.sketch-to-object]
+verify_jwt = true
+
+[functions.image-editor]
+verify_jwt = true
